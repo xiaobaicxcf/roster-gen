@@ -1,0 +1,17 @@
+month: 2026-12
+people:
+  - {name: 张三, role: 队长, rest_days: 3, rest_blocks: [3]}
+  - {name: 李四, role: 司机, rest_days: 6, rest_blocks: [2, 2, 2]}
+  - {name: 王五, role: 司机, rest_days: 6, rest_blocks: [2, 2, 2]}
+  - {name: 赵六, role: 司机, rest_days: 6, rest_blocks: [2, 2, 2]}
+  - {name: 钱七, role: 队员, rest_days: 6, rest_blocks: [3, 3]}
+  - {name: 孙八, role: 队员, rest_days: 6, rest_blocks: [3, 3]}
+  - {name: 周九, role: 队员, rest_days: 6, rest_blocks: [3, 3]}
+  - {name: 吴十, role: 队员, rest_days: 3, rest_blocks: [3]}
+rules:
+  night_roles: [司机]
+  night_per_night: 1
+  no_consecutive_nights: true
+  max_absent_per_night: {司机: 1}
+  all_on_duty_dates: [31]
+  leave_early_before_rest: true

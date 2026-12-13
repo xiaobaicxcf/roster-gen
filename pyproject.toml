@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "roster-gen"
+version = "0.1.0"
+description = "月度排班表生成器"
+requires-python = ">=3.10"
+dependencies = ["openpyxl>=3.1", "PyYAML>=6.0"]
+[project.scripts]
+roster-gen = "roster_gen.cli:main"
+[tool.setuptools.packages.find]
+include = ["roster_gen*"]
